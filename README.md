@@ -8,7 +8,7 @@ A small, responsive PHP interface for discovering travel destinations in Banglad
 2. Start Apache in the XAMPP Control Panel.
 3. Open `http://localhost/Test_Bangla-Travel-Spot/`.
 
-If the folder has a different name, update `BASE_URL` in `config.php`.
+If the folder has a different name, update `BASE_URL` in `config.php`,
 
 ## Included pages
 
